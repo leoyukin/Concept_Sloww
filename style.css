@@ -38,7 +38,7 @@ header {
     background-image: url('Images/leaves.gif');
     background-size: cover;
     background-repeat: no-repeat;
-    filter: opacity(0.25) contrast(1.8);
+    filter: opacity(0.15) contrast(1.2);
 }
 
 .Controls {
